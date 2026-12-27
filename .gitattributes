@@ -1,0 +1,7 @@
+* text=auto
+*.uvproj  text eol=crlf
+*.uvprojx text eol=crlf
+*.uvmpw   text eol=crlf
+*.h linguist-language=C
+nrf/keil/RTE/** linguist-vendored
+docs/** linguist-documentation

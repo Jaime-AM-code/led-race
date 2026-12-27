@@ -1,0 +1,26 @@
+# Keil uVision build output
+Objects/
+Listings/
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.map
+*.lst
+*.lnp
+*.dep
+*.htm
+*.iex
+
+# Per-user IDE and debugger state
+*.uvgui.*
+*.uvguix.*
+*.uvopt
+*.uvoptx
+*.scvd
+JLinkLog.txt
+JLinkSettings.ini
+
+# Proprietary Keil startup file: add your own copy (see README, "Building")
+lpc/src_lpc/Startup.s
